@@ -1,0 +1,81 @@
+.breadcrumb {
+    background: #262936;
+    border-radius: 40px;
+    padding: 20px 30px;
+}
+.breadcrumb a{
+    color: #bfc1c8;
+    transition: all .3s;
+    font-size: 0.9285714286em ;
+}
+.breadcrumb a:hover{
+    text-decoration: underline !important;
+}
+.breadcrumb a::after{
+    content: "";
+    background: url(../img/arrow-gray.png)no-repeat;
+    width: 12px;
+    height: 7px;
+    display: inline-block;
+    margin: 0 10px;
+}
+.contact-details{
+    background: #262936;
+}
+.map {
+    height: 220px;
+}
+address image{
+    left: 0;
+    top: 0;
+}
+.contact-info a {
+    color: #bfc1c8;
+}
+.contant{
+    padding: 70px 0;
+}
+.section-title{
+    font-weight: 300;
+    font-size: 36px;
+}
+.contact-form input{
+    border-radius:30px ;
+    width: 100%;
+    background-color: transparent;
+    padding: 10px;
+    border: 2px solid #393c48;
+      outline: none;
+}
+.contact-form input:focus{
+    border-color: #009ad8 !important;
+
+}
+.contact-form input:hover{
+    border-color: #009ad8;
+}
+textarea{
+      border-radius:30px ;
+    width: 100%;
+    background-color: transparent;
+    padding: 10px;
+    border: 2px solid #393c48;
+    min-height: 128px;
+      outline: none;
+}
+textarea:hover{
+    border-color: #009ad8;
+    
+}
+.text-right{
+    text-align: right;
+}
+button{
+    
+    border: none;
+    background: #009ad8;
+    padding: 5px 15px;
+    border-radius: 30px;
+    color: white;
+    font-size: 13px;
+}
