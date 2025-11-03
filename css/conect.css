@@ -46,6 +46,7 @@ address image{
     padding: 10px;
     border: 2px solid #393c48;
       outline: none;
+      color: #fff !important;
 }
 .contact-form input:focus{
     border-color: #009ad8 !important;
@@ -62,10 +63,14 @@ textarea{
     border: 2px solid #393c48;
     min-height: 128px;
       outline: none;
+      color: #fff !important;
 }
 textarea:hover{
     border-color: #009ad8;
     
+}
+textarea:focus{
+    border-color: #009ad8 !important;
 }
 .text-right{
     text-align: right;
